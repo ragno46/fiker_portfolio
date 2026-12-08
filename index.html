@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fiker Mersha | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome for clean icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- Animated Purple/Magenta Ribbon Wave Background -->
+  <canvas id="waveCanvas"></canvas>
+
+  <!-- Minimal Top Navbar -->
+  <header class="navbar" id="navbar">
+    <button class="theme-icon" id="waveBoostBtn" title="Boost Wave Speed">
+      <i class="fa-solid fa-sun"></i>
+    </button>
+    <nav class="nav-links">
+      <a href="#about" class="nav-link active">About</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section (Matches Reference Layout) -->
+  <section class="hero" id="home">
+    <div class="hero-container reveal">
+      <div class="profile-wrapper">
+        <!-- Replace 'profile.jpg' with your actual photo filename -->
+        <img src="Photo.jpg" alt="Fiker Mersha" class="profile-img" onerror="this.src='https://via.placeholder.com/200/1a1a24/a855f7?text=FM'" />
+      </div>
+      <div class="hero-info">
+        <div class="social-icons">
+          <a href="https://github.com" target="_blank" aria-label="GitHub" class="ripple-target"><i class="fa-brands fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn" class="ripple-target"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://tiktok.com" target="_blank" aria-label="TikTok" class="ripple-target"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <h1 class="hero-name">Fiker Mersha</h1>
+        <p class="hero-role">Grade 11 Student &amp; Web Developer</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Me Section -->
+  <section class="section" id="about">
+    <div class="container reveal">
+      <h2 class="section-title">About Me</h2>
+      <div class="glass-card about-card">
+        <p>
+          Hi, I'm Fiker Mersha, a web developer student focused on building fast, responsive, and user-friendly websites. I enjoy turning ideas into clean, functional code and am constantly exploring new technologies to sharpen my front-end and back-end skills. Welcome to my portfolio—take a look at what I’ve been building.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container reveal">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card glass-card ripple-target" data-skill="HTML">
+          <i class="fa-brands fa-html5 skill-icon html-color"></i>
+          <h3>HTML</h3>
+          <p>Semantic structure, accessible layouts, and clean markup.</p>
+          <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+        </div>
+
+        <div class="skill-card glass-card ripple-target" data-skill="CSS">
+          <i class="fa-brands fa-css3-alt skill-icon css-color"></i>
+          <h3>CSS</h3>
+          <p>Responsive Flexbox/Grid design, keyframe animations, and modern styling.</p>
+          <div class="progress-bar"><div class="progress" data-width="85%"></div></div>
+        </div>
+
+        <div class="skill-card glass-card ripple-target" data-skill="JavaScript">
+          <i class="fa-brands fa-js skill-icon js-color"></i>
+          <h3>JavaScript</h3>
+          <p>Interactive DOM manipulation, Canvas graphics, and dynamic logic.</p>
+          <div class="progress-bar"><div class="progress" data-width="75%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Centered Projects Section with Select Filter Animation -->
+  <section class="section" id="projects">
+    <div class="container reveal">
+      <h2 class="section-title">Projects</h2>
+
+      <!-- Select / Filter Tabs -->
+      <div class="filter-bar">
+        <button class="filter-btn active ripple-target" data-filter="all">All</button>
+        <button class="filter-btn ripple-target" data-filter="html-css">HTML &amp; CSS</button>
+        <button class="filter-btn ripple-target" data-filter="javascript">JavaScript</button>
+      </div>
+
+      <!-- Centered Project Grid -->
+      <div class="projects-center-grid">
+        <div class="project-card glass-card ripple-target" data-category="javascript">
+          <div class="project-tag">JavaScript</div>
+          <h3>Interactive Wave Portfolio</h3>
+          <p>A dark-themed personal portfolio featuring an HTML5 Canvas sine-wave ribbon animation and smooth scroll reveals.</p>
+          <a href="#home" class="project-btn">View Live <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="project-card glass-card ripple-target" data-category="html-css">
+          <div class="project-tag">HTML &amp; CSS</div>
+          <h3>Responsive Landing Page</h3>
+          <p>A fast, mobile-friendly product showcase built with modern CSS Grid, custom variables, and hover transitions.</p>
+          <a href="#projects" class="project-btn">View Code <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+
+        <div class="project-card glass-card ripple-target" data-category="javascript">
+          <div class="project-tag">JavaScript</div>
+          <h3>Grade 11 Study Task Tracker</h3>
+          <p>A browser-based to-do and study timer web app using JavaScript local storage to track daily school assignments.</p>
+          <a href="#projects" class="project-btn">View Code <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container reveal">
+      <h2 class="section-title">Contact</h2>
+      <div class="glass-card contact-card">
+        <p>Want to collaborate on a web project or connect? Send a message below.</p>
+        <form id="contactForm" class="contact-form">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Your Email" required />
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit" class="submit-btn ripple-target">Send Message</button>
+        </form>
+        <p id="formStatus" class="form-status"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Fiker Mersha. Built with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
